@@ -6,7 +6,7 @@
 
 Building things, solving problems, and learning new technologies.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Web+Development+Enthusiast;Exploring+IoT+Technology;Always+Learning+Something+New!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Always+Learning+Something+New!" />
 
 </div>
 
@@ -17,18 +17,6 @@ Building things, solving problems, and learning new technologies.
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,python,arduino,git,github,vscode" />
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
