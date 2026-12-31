@@ -47,7 +47,3 @@ Building things, solving problems, and learning new technologies.
 <div align="center">
 
 ### 💡 "Code. Learn. Build. Repeat."
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blueviolet&style=flat" />
-
-</div>
