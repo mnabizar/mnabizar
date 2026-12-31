@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <div align="center">
 
 # Hi there...I'm Muhammad Noor Abizar, you can call me Abizar 👋
